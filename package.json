@@ -1,0 +1,24 @@
+{
+  "name": "talent-iq",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "install-all": "npm install --prefix backend && npm install --prefix frontend",
+    "build": "npm run install-all && npm run build --prefix frontend",
+    "start": "npm run dev --prefix backend",
+    "dev": "npm run dev --prefix backend"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sarvnoor-kaur/codeproject.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Sarvnoor-kaur/codeproject/issues"
+  },
+  "homepage": "https://github.com/Sarvnoor-kaur/codeproject#readme"
+}
